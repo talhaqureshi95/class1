@@ -1,0 +1,3 @@
+A paragraph is a self-contained section of writing—usually made up of one or more related sentences—that focuses on a single main idea or point. It typically starts on a new line, either with an indented first line or a blank line above it.
+
+
